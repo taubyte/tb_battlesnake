@@ -1,0 +1,5 @@
+id: QmBs1ConfigRepoBattlesnakeTaubyteDevContainerX9hTn18fpK
+name: battlesnake
+description: Battlesnake snake bots as Taubyte serverless functions
+notification:
+    email: devnull@taubyte.com
